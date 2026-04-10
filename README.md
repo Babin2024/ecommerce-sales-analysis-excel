@@ -31,6 +31,7 @@ Customer ID, Customer Name, Segment
 Country, City, State, Region
 Product ID, Category, Sub-Category, Product Name
 Sales, Quantity, Discount, Profit
+
 🛠️ Tools and Technologies
 Microsoft Excel
 Pivot Tables
@@ -41,12 +42,14 @@ Data Cleaning (handling missing values, duplicates)
 Data Transformation (date formatting, calculated columns)
 Pivot Table Analysis
 Dashboard Creation using charts and slicers
+
 🔍 Key Insights
 Identified top-performing products and categories
 Found regions contributing highest revenue
 Observed monthly sales trends
 Analyzed impact of discount on profit
 Detected customer segment performance
+
 📊 Dashboard / Output
 Interactive Excel Dashboard
 Sales Trend Charts
